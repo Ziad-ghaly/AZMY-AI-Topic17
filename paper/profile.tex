@@ -1,0 +1,6 @@
+\newcommand{\Team}{AZMY AI}
+\newcommand{\Angle}{Arabic Orthographic Confusions}
+\newcommand{\Workload}{generated substitutions among Arabic orthographic variants}
+\newcommand{\Motivation}{Preserving letter distinctions enables a direct test of confusions among common orthographic forms. Length stays fixed, which controls one source of variation in edit distance.}
+\newcommand{\Generation}{The generator uses seed 17094. It filters targets to those with an eligible letter and selects uniformly among eligible position--replacement pairs. The confusion sets cover alef forms, ya and alef maqsura, ta marbuta and ha, waw and waw with hamza, and ya with hamza and standalone hamza. The groups overlap neither in letters nor membership. Each instance is one substitution.}
+\newcommand{\Collision}{An orthographic replacement can produce an attested token, including a conventional variant. Because the benchmark defines the original dictionary word as the intended target, it records that collision as a ranking miss even if both forms are acceptable in another context.}
